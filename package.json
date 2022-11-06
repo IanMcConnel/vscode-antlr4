@@ -7,7 +7,7 @@
         "color": "#2789e1",
         "theme": "dark"
     },
-    "version": "2.3.0",
+    "version": "2.3.1",
     "publisher": "mike-lischke",
     "license": "SEE LICENSE IN LICENSE.txt",
     "repository": {
@@ -550,7 +550,8 @@
         "local-test": "jest --watch --coverage",
         "test": "jest  --watchAll=false --no-coverage",
         "antlr4ts": "antlr4ts -visitor -Xexact-output-dir grammars/ANTLRv4LexBasic.g4 grammars/ANTLRv4Lexer.g4 grammars/ANTLRv4Parser.g4 -o src/parser",
-        "lint": "eslint \"./src/**/*.ts\""
+        "lint": "eslint \"./src/**/*.ts\"",
+        "postinstall": "node ./scripts/setup-native.js"
     },
     "dependencies": {
         "@unicode/unicode-11.0.0": "^1.2.1",
